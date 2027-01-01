@@ -1,0 +1,38 @@
+{
+  "source_rows": 6,
+  "target_rows": 7,
+  "affected_ids": 4,
+  "issue_count": 4,
+  "by_issue": {
+    "amount_minor_units": 1,
+    "duplicate_target": 1,
+    "missing": 1,
+    "unexpected": 1
+  },
+  "details": [
+    {
+      "transaction_id": "T003",
+      "issue": "amount_minor_units",
+      "source_value": 7500,
+      "target_value": 7900
+    },
+    {
+      "transaction_id": "T004",
+      "issue": "duplicate_target",
+      "source_rows": 1,
+      "target_rows": 2
+    },
+    {
+      "transaction_id": "T005",
+      "issue": "missing",
+      "source_rows": 1,
+      "target_rows": 0
+    },
+    {
+      "transaction_id": "T007",
+      "issue": "unexpected",
+      "source_rows": 0,
+      "target_rows": 1
+    }
+  ]
+}
